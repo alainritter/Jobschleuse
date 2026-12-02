@@ -27,7 +27,7 @@ Frontend-Arbeit passiert in `frontend/` (Vite + React + TypeScript + shadcn/ui) 
 ## Gotchas
 
 - LLM-Output (`llm.py`) wird aktiv gegen `profile.yaml` validiert (keine erfundenen Angaben, keine Technologien außerhalb des Profils, erzwungenes Antwortschema) — nicht blind übernehmen, wenn an der Generierung gearbeitet wird.
-- Git-Workflow: Feature-Branches + Pull Requests (nicht mehr direkt auf `master` committen).
+- Git-Workflow: Feature-Branches + Pull Requests (nicht direkt auf `master` committen).
 
 ## Doku
 
