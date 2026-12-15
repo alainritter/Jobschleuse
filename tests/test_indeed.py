@@ -117,3 +117,10 @@ def test_fetch_jobs_reicht_suchparameter_durch(monkeypatch):
     assert aufruf["distance"] == 50
     assert aufruf["country_indeed"] == "germany"
     assert aufruf["hours_old"] == 168
+
+
+def test_parse_jobs_treats_pd_na_like_missing():
+    import pandas as pd
+
+    items = indeed.parse_jobs([_row(company=pd.NA, min_amount=pd.NA)])
+    assert len(items) == 1

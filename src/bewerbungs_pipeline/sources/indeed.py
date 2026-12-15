@@ -29,6 +29,8 @@ def _clean(value):
     """None bleibt None, NaN/NaT (pandas) wird ebenfalls zu None."""
     if value is None:
         return None
+    if type(value).__name__ == "NAType":  # pd.NA (pandas 3), ohne pandas-Import
+        return None
     if value != value:  # NaN- und NaT-Erkennung ohne pandas-Import
         return None
     return value

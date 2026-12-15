@@ -6,14 +6,14 @@ requires-python = ">=3.14"
 dependencies = [
     "httpx",
     "pydantic",
-    "openai",
+    "openai>=3.69.1",
     "pyyaml",
     "python-dotenv",
     "fastapi>=0.141.1",
-    "uvicorn>=0.52.1",
-    "playwright>=1.62.0",
-    "python-jobspy>=1.4.0",
-    "python-multipart>=0.0.32",
+    "uvicorn>=0.57.0",
+    "playwright>=1.66.0",
+    "python-jobspy>=1.5.0",
+    "python-multipart>=0.0.34",
 ]
 
 [project.scripts]
